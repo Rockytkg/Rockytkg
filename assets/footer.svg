@@ -1,0 +1,19 @@
+<svg width="1000" height="140" viewBox="0 0 1000 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1000" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="0.5" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="ftext" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0 30 Q 250 0 500 25 T 1000 20 L1000 0 L0 0 Z" fill="#0d1117"/>
+  <path d="M0 40 Q 250 12 500 35 T 1000 32 L1000 140 L0 140 Z" fill="url(#fbg)"/>
+
+  <text x="500" y="85" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="4" fill="url(#ftext)">BREAK THINGS · BUILD THINGS</text>
+  <text x="500" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#64748b">© Rockytkg — crafted with code</text>
+</svg>
