@@ -1,98 +1,63 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1200&color=2AA889&center=true&vCenter=true&width=500&lines=Hi+there%2C+I'm+Rockytkg+%F0%9F%91%8B;Code+%C2%B7+Security+%C2%B7+Game)](https://git.io/typing-svg)
+
+<img src="https://img.shields.io/github/followers/Rockytkg?style=for-the-badge&color=2aa889&labelColor=1a1b26" alt="followers" />
+<img src="https://img.shields.io/github/stars/Rockytkg?style=for-the-badge&color=e0af68&labelColor=1a1b26" alt="stars" />
+<a href="https://letanml.xyz"><img src="https://img.shields.io/badge/letanml.xyz-7aa2f7?style=for-the-badge&logoColor=white&labelColor=1a1b26" alt="website" /></a>
+
 </div>
-
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hello+World!+I'm+Rockytkg+%F0%9F%91%8B;Hacker+%F0%9F%92%BB+%7C+Gamer+%F0%9F%8E%AE+%7C+Dreamer+%F0%9F%8C%9F" alt="Typing SVG">
-</h1>
-
-<p align="center">
-  <a href="https://github.com/Rockytkg"><img src="https://img.shields.io/github/followers/Rockytkg?style=for-the-badge" alt="GitHub Followers"></a>
-  <a href="https://github.com/Rockytkg"><img src="https://img.shields.io/github/stars/Rockytkg?style=for-the-badge" alt="GitHub Stars"></a>
-  <a href="https://letanml.xyz"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website Badge"></a>
-</p>
-
-<p align="center">
-  <img src="https://media.giphy.com/media/LMt9638dO8dftAjtco/giphy.gif" width="400" height="300" frameBorder="0" class="giphy-embed">
-</p>
-
-<h3 align="center">一句话介绍</h3>
-<p align="center">
-  我是一名热爱黑客技术和游戏的计算机科学专业学生,平日里我像一名黑客一样钻研网络安全,夜晚时我就化身为一名游戏玩家,在虚拟世界中释放自己的灵魂! 😜
-</p>
-
-### 👨‍💻 技能和经验
-
-<img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300"/>
-
-- 💻 **编程语言**
-  ![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=Python)
-  ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c)
-  ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java)
-  
-- 🌐 **网络安全**
-  ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kali-linux)
-  ![Penetration Testing](https://img.shields.io/badge/-Penetration%20Testing-D14836?style=flat-square&logo=hack-the-box)
-  ![Incident Response](https://img.shields.io/badge/-Incident%20Response-D22D09?style=flat-square&logo=incident-response)
-  
-- 🛡️ **信息安全**
-  ![Cryptography](https://img.shields.io/badge/-Cryptography-3C873A?style=flat-square&logo=lock)
-  ![Security Protocols](https://img.shields.io/badge/-Security%20Protocols-306998?style=flat-square&logo=protocol)
-  ![Malware Analysis](https://img.shields.io/badge/-Malware%20Analysis-811E9F?style=flat-square&logo=malware)
-  
-- 🔍 **审计**
-  ![Code Auditing](https://img.shields.io/badge/-Code%20Auditing-B7472A?style=flat-square&logo=code)
-  ![System Auditing](https://img.shields.io/badge/-System%20Auditing-7E5109?style=flat-square&logo=system)
-
-<br>
-
-### 🌱 我正在学习
-
-<p>
-  <img align="right" src="https://media.giphy.com/media/26tn33Pm8QnwdtUDe/giphy.gif" width="300" />
-  
-  🔭 网络安全和应急响应的高级知识<br>
-  🔍 逆向工程和恶意软件分析<br>
-  📖 新的编程语言和工具<br>
-  💡 提升开发效率和解决问题的能力<br>
-  🎮 游戏开发和设计
-</p>
-
-<br>
-
-### 📫 如何联系我
-
-<p>
-  <a href="mailto:liushicoto@foxmail.com">
-    <img src="https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Rockytkg">
-    <img src="https://img.shields.io/badge/github-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-### 📊 我的 GitHub 统计
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rockytkg&show_icons=true&theme=radical" alt="Rockytkg's GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rockytkg&layout=compact&theme=radical" alt="Top Langs">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rockytkg&theme=radical" alt="GitHub Streak">
-</p>
-
-### 🏆 成就
-
-<p align="center">
-  <img src="https://media.giphy.com/media/dxn6fRlTIShoeBr69N/giphy.gif" width="200" height="200" frameBorder="0" class="giphy-embed">
-</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Rockytkg&color=blueviolet" alt="Profile views">
-</p>
+🌿 **关于我**
 
-⭐️ From [@Rockytkg](https://github.com/Rockytkg) with 💖
+> 白天像黑客一样钻研网络安全，夜晚在虚拟世界里释放灵魂。
+
+- 🔭 关注网络安全、应急响应与逆向工程
+- 🛠️ 主要用 Python / C / Java，Linux 桌面用户（Fedora）
+- 🎮 偶尔折腾游戏开发，最近在给笔记本移植指纹驱动
+- 📫 联系：[`liushicoto@foxmail.com`](mailto:liushicoto@foxmail.com)
+
+---
+
+🧰 **技术栈**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+📊 **GitHub 统计**
+
+<div align="center">
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rockytkg&show_icons=true&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rockytkg&layout=compact&hide_border=true&title_color=2AA889&text_color=c0caf5&bg_color=1a1b26)](https://github.com/Rockytkg)
+
+[![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Rockytkg&hide_border=true&background=1a1b26&ring=2AA889&fire=E0AF68&currStreakLabel=2AA889&sideLabels=c0caf5&dates=565f89&currStreakNum=c0caf5&sideNums=c0caf5)](https://github.com/Rockytkg)
+
+</div>
+
+---
+
+🌱 **正在学习**
+
+- 网络安全与应急响应的进阶知识
+- 逆向工程与恶意软件分析
+- 更高效的工作流与新工具
+
+<div align="center">
+
+[![Profile Views](https://komarev.com/ghpvc/?username=Rockytkg&color=2aa889&style=flat)](https://github.com/Rockytkg)
+
+*Designed with 💚 · [github.com/Rockytkg](https://github.com/Rockytkg)*
+
+</div>
