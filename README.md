@@ -4,7 +4,6 @@
 
 <img src="https://img.shields.io/github/followers/Rockytkg?style=for-the-badge&color=2aa889&labelColor=1a1b26" alt="followers" />
 <img src="https://img.shields.io/github/stars/Rockytkg?style=for-the-badge&color=e0af68&labelColor=1a1b26" alt="stars" />
-<a href="https://letanml.xyz"><img src="https://img.shields.io/badge/letanml.xyz-7aa2f7?style=for-the-badge&logoColor=white&labelColor=1a1b26" alt="website" /></a>
 
 </div>
 
@@ -18,6 +17,33 @@
 - 🛠️ 主要用 Python / C / Java，Linux 桌面用户（Fedora）
 - 🎮 偶尔折腾游戏开发，最近在给笔记本移植指纹驱动
 - 📫 联系：[`liushicoto@foxmail.com`](mailto:liushicoto@foxmail.com)
+
+---
+
+✨ **精选项目**
+
+<div align="center">
+
+[![goodix-linux-27c6-5125](https://github-readme-stats.vercel.app/api/pin/?username=Rockytkg&repo=goodix-linux-27c6-5125&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg/goodix-linux-27c6-5125)
+[![AIContentSummary](https://github-readme-stats.vercel.app/api/pin/?username=Rockytkg&repo=AIContentSummary&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg/AIContentSummary)
+
+[![XTerm](https://github-readme-stats.vercel.app/api/pin/?username=Rockytkg&repo=XTerm&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg/XTerm)
+[![STranslate.Plugin.Tts.MiMo](https://github-readme-stats.vercel.app/api/pin/?username=Rockytkg&repo=STranslate.Plugin.Tts.MiMo&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg/STranslate.Plugin.Tts.MiMo)
+
+[![AutoMoGuDingCheckIn](https://github-readme-stats.vercel.app/api/pin/?username=Rockytkg&repo=AutoMoGuDingCheckIn&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg/AutoMoGuDingCheckIn)
+[![redb-cli](https://github-readme-stats.vercel.app/api/pin/?username=Rockytkg&repo=redb-cli&hide_border=true&title_color=2AA889&text_color=c0caf5&icon_color=7AA2F7&bg_color=1a1b26)](https://github.com/Rockytkg/redb-cli)
+
+</div>
+
+---
+
+📈 **提交贡献**
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rockytkg&bg_color=1a1b26&color=c0caf5&line=2aa889&point=e0af68&area=true&hide_border=true)](https://github.com/Rockytkg)
+
+</div>
 
 ---
 
